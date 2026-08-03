@@ -73,17 +73,12 @@ document.addEventListener("mousemove",(e)=>{
  Mobile Menu
 =========================================*/
 
-const menuBtn =
-document.querySelector(".menu-btn");
+const menuBtn = document.querySelector(".menu-btn");
+const navLinks = document.querySelector(".nav-links");
 
-const navLinks =
-document.querySelector(".nav-links");
-
-menuBtn.onclick=()=>{
-
+menuBtn.addEventListener("click", () => {
     navLinks.classList.toggle("active");
-
-};
+});
 
 /*=========================================
  Close Menu After Click
