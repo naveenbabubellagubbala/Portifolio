@@ -1,299 +1,1261 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <title>Naveen Babu Bellagubbala – Portfolio</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Google Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- External CSS -->
-  <link rel="stylesheet" href="style.css">
+    <title>Naveen Babu Bellagubbala | Generative AI Engineer</title>
+
+    <!-- Google Font -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- AOS -->
+
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+        rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
+    <!--================ LOADER =================-->
 
-<!-- ================= HEADER ================= -->
-<header class="header-bar">
-  <div class="header-left">
-    <img src="./naveen.pic.jpeg" alt="Naveen Babu Bellagubbala" class="header-profile-pic">
+<div id="loader">
 
-    <div class="header-text">
-      <h1>Naveen Babu Bellagubbala</h1>
+    <div class="loader-logo">
 
-      <p class="header-role">
-        Entry-Level Software Developer | Python & Gen AI
-      </p>
+        NB
 
-      <p class="header-sub">
-        Hands-on experience in Python, Gen AI, Machine Learning fundamentals.
-      </p>
-
-      <p class="header-open">
-        Open to Entry-Level Python Developer & Software Developer.
-      </p>
     </div>
-  </div>
 
-  <nav>
-    <ul>
-      <li><a href="#about">Home</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#internships">Internships</a></li>
-      <li><a href="#certifications">Certifications</a></li>
-      <li><a href="#contact">Contact</a></li>
-      <li><a href="#resume">Resume</a></li>
-    </ul>
-  </nav>
-</header>
+    <div class="loader-text">
 
+        Initializing AI Portfolio...
 
-<!-- ================= ABOUT ================= -->
-<section id="about" class="about">
-    <div class="about-text">
-      <h2>About Me</h2>
-
-      <p>
-        I am Naveen Babu Bellagubbala, a B.Tech graduate in Electronics and Communication Engineering
-        from NRI Institute of Technology, with a strong interest in software development.
-      </p>
-
-      <p>
-        I have hands-on experience through internships and academic projects, where I worked with
-        Python, Generative AI, along with exposure to machine learning workflows.
-      </p>
-
-      <p>
-        I enjoy building practical, user-focused applications and continuously improving my
-        technical skills by solving real-world problems and working in collaborative environments.
-      </p>
     </div>
-  </div>
-</section>
 
-<!-- ================= EDUCATION ================= -->
-<section id="education">
-  <h2>Education</h2>
-  <ul>
-    <li>
-      <strong>B.Tech – Electronics and Communication Engineering</strong><br>
-      NRI Institute of Technology (2021–2025)<br>
-      Percentage: 65
-    </li>
-    <li>
-      <strong>Intermediate (MPC)</strong><br>
-      Sri Chaitanya Junior College (2019 – 2021)<br>
-      CGPA: 5.4
-    </li>
-    <li>
-      <strong>SSC (10th Standard)</strong><br>
-      Ravindra Bharathi Public School (2018 – 2019)<br>
-      GPA: 8.7
-    </li>
-  </ul>
-</section>
+    <div class="loader-bar">
 
+        <div class="loader-fill"></div>
+
+    </div>
+
+</div>
+
+    <!-- Scroll Progress -->
+
+    <div id="progress-bar"></div>
+
+    <!-- Cursor Glow -->
+
+    <div class="cursor-glow"></div>
+
+    <!-- Animated Background -->
+
+    <div class="background">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+
+        <div class="logo">
+
+            Naveen
+
+        </div>
+
+        <div class="menu-btn">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="#">Home</a></li>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#skills">Skills</a></li>
+
+            <li><a href="#experience">Experience</a></li>
+
+            <li><a href="#projects">Projects</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+        <a href="./resume/updated_resume.pdf"
+            download
+            class="resume-btn">
+
+            Resume
+
+        </a>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <!-- LEFT -->
+
+        <div class="hero-left"
+            data-aos="fade-right">
+
+            <p class="welcome">
+
+                👋 Hello, I'm
+
+            </p>
+
+            <h1>
+
+                Naveen Babu
+
+            </h1>
+
+            <h2>
+
+                <span id="typing"></span>
+
+            </h2>
+
+            <p class="hero-description">
+
+                Building intelligent AI applications using
+                Large Language Models,
+                LangChain,
+                FastAPI,
+                Streamlit,
+                AI Agents and Retrieval-Augmented Generation.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects"
+                    class="btn primary">
+
+                    View Projects
+
+                </a>
+
+                <a href="./resume/updated_resume.pdf"
+                    download
+                    class="btn secondary">
+
+                    Download Resume
+
+                </a>
+
+            </div>
+
+            <div class="social-icons">
+
+                <a href="https://github.com/naveenbabubellagubbala">
+
+                    <i class="fab fa-github"></i>
+
+                </a>
+
+                <a href="https://linkedin.com/in/naveenbabubellagubbala">
+
+                    <i class="fab fa-linkedin"></i>
+
+                </a>
+
+                <a href="mailto:naveenbabubellagubbala@gmail.com">
+
+                    <i class="fas fa-envelope"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="hero-right"
+            data-aos="fade-left">
+
+            <div class="image-box">
+
+                <img src="./images/naveenbabu_image.jpeg"
+                    alt="Naveen Babu">
+
+                <div class="ring"></div>
+
+            </div>
+
+            <div class="floating-icons">
+
+                <i class="fa-brands fa-python"></i>
+
+                <i class="fa-solid fa-robot"></i>
+
+                <i class="fa-solid fa-brain"></i>
+
+                <i class="fa-solid fa-code"></i>
+
+                <i class="fa-solid fa-database"></i>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= ABOUT ================= -->
+
+<section class="about" id="about">
+
+    <div class="section-heading" data-aos="fade-up">
+
+        <h4>Who I Am</h4>
+
+        <h2>About Me</h2>
+
+    </div>
+
+    <div class="about-container">
+
+        <!-- LEFT -->
+
+        <div class="about-image" data-aos="fade-right">
+
+            <div class="about-card">
+
+                <img src="./images/naveenbabu_image.jpeg"
+                    alt="Naveen Babu">
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="about-content"
+            data-aos="fade-left">
+
+            <span class="about-tag">
+
+                Generative AI Engineer
+
+            </span>
+
+            <h3>
+
+                Passionate about Building Intelligent AI Systems
+
+            </h3>
+
+            <p>
+
+                I am a passionate Generative AI Engineer and Python Developer
+                focused on building production-ready AI applications using
+                Large Language Models, LangChain, FastAPI, Streamlit,
+                Retrieval-Augmented Generation (RAG), Prompt Engineering,
+                and AI Agents.
+
+            </p>
+
+            <p>
+
+                I enjoy solving real-world problems through AI automation,
+                backend engineering, and modern software development.
+
+            </p>
+
+            <div class="about-grid">
+
+                <div class="about-box">
+
+                    <i class="fa-solid fa-graduation-cap"></i>
+
+                    <h4>Education</h4>
+
+                    <p>B.Tech (ECE)</p>
+
+                </div>
+
+                <div class="about-box">
+
+                    <i class="fa-solid fa-robot"></i>
+
+                    <h4>Specialization</h4>
+
+                    <p>Generative AI</p>
+
+                </div>
+
+                <div class="about-box">
+
+                    <i class="fa-solid fa-code"></i>
+
+                    <h4>Languages</h4>
+
+                    <p>C, Python</p>
+
+                </div>
+
+                <div class="about-box">
+
+                    <i class="fa-solid fa-layer-group"></i>
+
+                    <h4>Experience</h4>
+
+                    <p>AI Projects</p>
+
+                </div>
+
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-card">
+
+                    <h2>3+</h2>
+
+                    <span>AI Projects</span>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h2>10+</h2>
+
+                    <span>Technologies</span>
+
+                </div>
+
+                <div class="stat-card">
+
+                    <h2>100%</h2>
+
+                    <span>Passion</span>
+
+                </div>
+
+            </div>
+
+            <a href="./resume/updated_resume.pdf"
+                download
+                class="btn primary">
+
+                Download Resume
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
 <!-- ================= SKILLS ================= -->
-<section id="skills">
-  <h2>Technical Skills</h2>
-  <ul>
-    <li>
-      <strong>Programming & Scripting:</strong><br>
-      Python 
-    </li>
 
-    <li>
-      <strong>Automation & Productivity Tools:</strong><br>
-      Google collab , Jupyter Notebook
-    </li>
+<section class="skills" id="skills">
 
-    <li>
-      <strong>Frameworks & Libraries:</strong><br>
-      Pytorch , Tensorflow , Scikit-learn
-    </li>
+    <div class="section-heading" data-aos="fade-up">
 
-    <li>
-      <strong>Version Control & Tools:</strong><br>
-      Git, GitHub, Version Control Systems
-    </li>
+        <h4>What I Know</h4>
 
-    <li>
-      <strong>Machine Learning:</strong><br>
-      Machine Learning Fundamentals, Data Preprocessing, Model Training, CNN, KNN, RNN
-    </li>
+        <h2>Technical Skills</h2>
 
-    <li>
-      <strong>Developer Tools:</strong><br>
-      VS Code, MATLAB, Xilinx, Arduino IDE, Micro Wind
-    </li>
-  </ul>
+    </div>
+
+    <div class="skills-container">
+
+        <!-- AI -->
+
+        <div class="skill-category" data-aos="fade-up">
+
+            <div class="category-title">
+
+                <i class="fa-solid fa-brain"></i>
+
+                <h3>Generative AI</h3>
+
+            </div>
+
+            <div class="skill">
+
+                <span>Large Language Models (LLMs)</span>
+
+                <div class="progress">
+
+                    <div class="progress-bar" style="width:95%">
+
+                        <span>65%</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="skill">
+
+                <span>Prompt Engineering</span>
+
+                <div class="progress">
+
+                    <div class="progress-bar" style="width:92%">
+
+                        <span>60%</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="skill">
+
+                <span>RAG</span>
+
+                <div class="progress">
+
+                    <div class="progress-bar" style="width:90%">
+
+                        <span>66%</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="skill">
+
+                <span>AI Agents</span>
+
+                <div class="progress">
+
+                    <div class="progress-bar" style="width:88%">
+
+                        <span>70%</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Development -->
+
+        <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+
+            <div class="category-title">
+
+                <i class="fa-solid fa-code"></i>
+
+                <h3>Development</h3>
+
+            </div>
+
+            <div class="skill">
+
+                <span>Python</span>
+
+                <div class="progress">
+
+                    <div class="progress-bar" style="width:95%">
+
+                        <span>85%</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="skill">
+
+                <span>FastAPI</span>
+
+                <div class="progress">
+
+                    <div class="progress-bar" style="width:90%">
+
+                        <span>61%</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="skill">
+
+                <span>Streamlit</span>
+
+                <div class="progress">
+
+                    <div class="progress-bar" style="width:92%">
+
+                        <span>77%</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="skill">
+
+                <span>REST API</span>
+
+                <div class="progress">
+
+                    <div class="progress-bar" style="width:90%">
+
+                        <span>59%</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- TECH STACK -->
+
+    <div class="tech-stack" data-aos="zoom-in">
+
+        <div class="tech-card">
+
+            <i class="fa-brands fa-python"></i>
+
+            <span>Python</span>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-robot"></i>
+
+            <span>LangChain</span>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-network-wired"></i>
+
+            <span>FastAPI</span>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-database"></i>
+
+            <span>FAISS</span>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-layer-group"></i>
+
+            <span>ChromaDB</span>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-users-gear"></i>
+
+            <span>CrewAI</span>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-diagram-project"></i>
+
+            <span>LangGraph</span>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-brands fa-git-alt"></i>
+
+            <span>Git</span>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= EXPERIENCE ================= -->
+
+<section class="experience" id="experience">
+
+    <div class="section-heading" data-aos="fade-up">
+
+        <h4>Journey</h4>
+
+        <h2>Education & Experience</h2>
+
+    </div>
+
+    <div class="timeline">
+
+        <!-- Experience -->
+
+        <div class="timeline-item left" data-aos="fade-right">
+
+            <div class="timeline-icon">
+
+                <i class="fa-solid fa-briefcase"></i>
+
+            </div>
+
+            <div class="timeline-content">
+
+                <span class="timeline-date">
+
+                    Aug 2025 – Feb 2026
+
+                </span>
+
+                <h3>
+
+                    Generative AI Trainee
+
+                </h3>
+
+                <h4>
+
+                    CTDCAESS
+
+                </h4>
+
+                <p>
+
+                    Developed AI-powered applications using Python,
+                    LangChain, FastAPI, Streamlit, REST APIs,
+                    Retrieval-Augmented Generation (RAG),
+                    AI Agents, CrewAI and Groq/OpenAI APIs.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Education -->
+
+        <div class="timeline-item right" data-aos="fade-left">
+
+            <div class="timeline-icon">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+            </div>
+
+            <div class="timeline-content">
+
+                <span class="timeline-date">
+
+                    2021 – 2025
+
+                </span>
+
+                <h3>
+
+                    Bachelor of Technology
+
+                </h3>
+
+                <h4>
+
+                    Electronics & Communication Engineering
+
+                </h4>
+
+                <p>
+
+                    NRI Institute of Technology,
+                    Agiripalli.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Certification -->
+
+        <div class="timeline-item left" data-aos="fade-right">
+
+            <div class="timeline-icon">
+
+                <i class="fa-solid fa-certificate"></i>
+
+            </div>
+
+            <div class="timeline-content">
+
+                <span class="timeline-date">
+
+                    Professional Learning
+
+                </span>
+
+                <h3>
+
+                    Generative AI & Agentic AI
+
+                </h3>
+
+                <h4>
+
+                    Diploma Certification
+
+                </h4>
+
+                <p>
+
+                    Specialized in Large Language Models,
+                    Prompt Engineering,
+                    LangChain,
+                    AI Agents,
+                    FastAPI,
+                    Streamlit,
+                    Vector Databases
+                    and Enterprise AI.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!--================ PROJECTS =================-->
+
+<section class="projects" id="projects">
+
+    <div class="section-heading" data-aos="fade-up">
+
+        <h4>Portfolio</h4>
+
+        <h2>Featured Projects</h2>
+
+        <p>
+            Here are some of the AI and IoT projects I have built,
+            demonstrating my expertise in Generative AI, Python,
+            FastAPI, LangChain, Streamlit and Embedded Systems.
+        </p>
+
+    </div>
+
+    <div class="projects-container">
+
+        <!-- ================= PROJECT 1 ================= -->
+
+        <div class="project-card" data-aos="zoom-in">
+
+            <div class="featured-badge">
+
+                ⭐ Featured
+
+            </div>
+
+            <div class="project-image">
+
+                <img src="./images/project1.png"
+                    alt="AI Resume Screening">
+
+            </div>
+
+            <div class="project-content">
+
+                <h3>
+
+                    AI Resume Screening & Hiring Copilot
+
+                </h3>
+
+                <p>
+
+                    AI-powered recruitment assistant that analyzes PDF and DOCX resumes,
+                    extracts candidate information, calculates ATS compatibility scores,
+                    generates AI summaries, resume improvement suggestions,
+                    and interview questions using Large Language Models.
+
+                </p>
+
+                <div class="project-features">
+
+                    <span>✔ ATS Score</span>
+
+                    <span>✔ Resume Parsing</span>
+
+                    <span>✔ AI Summary</span>
+
+                    <span>✔ Interview Questions</span>
+
+                    <span>✔ FastAPI APIs</span>
+
+                    <span>✔ Streamlit Dashboard</span>
+
+                </div>
+
+                <div class="project-tech">
+
+                    <span>Python</span>
+
+                    <span>FastAPI</span>
+
+                    <span>LangChain</span>
+
+                    <span>Streamlit</span>
+
+                    <span>Groq API</span>
+
+                    <span>PyPDF</span>
+
+                    <span>REST API</span>
+
+                </div>
+
+                <div class="project-buttons">
+
+                    <a href="https://ai-hiring-copilot-dtjynwuuuvrw6jsinfxaq6.streamlit.app/"
+                        class="project-btn">
+
+                        Live Demo
+
+                    </a>
+
+                    <a href="https://github.com/naveenbabubellagubbala/ai-hiring-copilot"
+                        class="project-btn secondary-btn">
+
+                        GitHub
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ================= PROJECT 2 ================= -->
+
+        <div class="project-card"
+            data-aos="zoom-in"
+            data-aos-delay="100">
+
+            <div class="project-image">
+
+                <img src="./images/project2.jpg"
+                    alt="BHOT WATCH">
+
+            </div>
+
+            <div class="project-content">
+
+                <h3>
+
+                    BHOT WATCH
+
+                    <br>
+
+                    IoT Based Wearable Health Monitoring System
+
+                </h3>
+
+                <p>
+
+                    Smart wearable health monitoring system that continuously
+                    monitors heart rate and body temperature,
+                    tracks GPS location during emergencies,
+                    and sends alerts for quick medical response.
+
+                </p>
+
+                <div class="project-features">
+
+                    <span>✔ Heart Rate</span>
+
+                    <span>✔ Temperature Sensor</span>
+
+                    <span>✔ GPS Tracking</span>
+
+                    <span>✔ Emergency Alerts</span>
+
+                    <span>✔ ESP32</span>
+
+                    <span>✔ Arduino</span>
+
+                </div>
+
+                <div class="project-tech">
+
+                    <span>ESP32</span>
+
+                    <span>Arduino</span>
+
+                    <span>IoT</span>
+
+                    <span>GPS</span>
+
+                    <span>Embedded Systems</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!--================ ACHIEVEMENTS =================-->
+
+<section class="achievements" id="achievements">
+
+    <div class="section-heading" data-aos="fade-up">
+
+        <h4>Recognition</h4>
+
+        <h2>Achievements & Certifications</h2>
+
+    </div>
+
+    <div class="achievement-wrapper">
+
+        <!-- Left -->
+
+        <div class="achievement-left" data-aos="fade-right">
+
+            <div class="achievement-card">
+
+                <i class="fa-solid fa-trophy"></i>
+
+                <h3>AI Projects</h3>
+
+                <h2>3+</h2>
+
+                <p>
+                    Built multiple AI-powered applications using
+                    Python, LangChain, FastAPI,
+                    Streamlit and LLMs.
+                </p>
+
+            </div>
+
+            <div class="achievement-card">
+
+                <i class="fa-solid fa-code"></i>
+
+                <h3>Technologies</h3>
+
+                <h2>10+</h2>
+
+                <p>
+                    Hands-on experience with modern AI
+                    frameworks and backend technologies.
+                </p>
+
+            </div>
+
+            <div class="achievement-card">
+
+                <i class="fa-solid fa-brain"></i>
+
+                <h3>Learning</h3>
+
+                <h2>Continuous</h2>
+
+                <p>
+                    Constantly learning Agentic AI,
+                    LangGraph,
+                    MCP,
+                    Enterprise AI Systems.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Right -->
+
+        <div class="certificate-grid" data-aos="fade-left">
+
+            <div class="certificate-card">
+
+                <i class="fa-solid fa-award"></i>
+
+                <h3>Python Basic</h3>
+
+                <p>HackerRank</p>
+
+                <a href="./images/python_basic certificate.pdf"
+                   target="_blank">
+
+                    View Certificate
+
+                </a>
+
+            </div>
+
+            <div class="certificate-card">
+
+                <i class="fa-solid fa-medal"></i>
+
+                <h3>NPTEL Certificate</h3>
+
+                <p>Government Certification</p>
+
+                <a href="./images/nptel_certificate.pdf"
+                   target="_blank">
+
+                    View Certificate
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!--================ CONTACT =================-->
+
+<section class="contact" id="contact">
+
+    <div class="section-heading" data-aos="fade-up">
+
+        <h4>Get In Touch</h4>
+
+        <h2>Let's Build Something Amazing</h2>
+
+    </div>
+
+    <div class="contact-container">
+
+        <!-- LEFT -->
+
+        <div class="contact-info" data-aos="fade-right">
+
+            <div class="contact-card">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <div>
+
+                    <h3>Email</h3>
+
+                    <p>naveenbabubellagubbala@gmail.com</p>
+
+                </div>
+
+            </div>
+
+            <div class="contact-card">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <div>
+
+                    <h3>Phone</h3>
+
+                    <p>+91 6303001651</p>
+
+                </div>
+
+            </div>
+
+            <div class="contact-card">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <div>
+
+                    <h3>Location</h3>
+
+                    <p>Hyderabad, Telangana</p>
+
+                </div>
+
+            </div>
+
+            <div class="social-contact">
+
+                <a href="https://github.com/naveenbabubellagubbala">
+
+                    <i class="fab fa-github"></i>
+
+                </a>
+
+                <a href="https://linkedin.com/in/naveenbabubellagubbala">
+
+                    <i class="fab fa-linkedin"></i>
+
+                </a>
+
+                <a href="mailto:naveenbabubellagubbala@gmail.com">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="contact-form" data-aos="fade-left">
+
+            <form id="contact-form">
+
+    <input
+        type="text"
+        name="user_name"
+        placeholder="Your Name"
+        required>
+
+    <input
+        type="email"
+        name="user_email"
+        placeholder="Your Email"
+        required>
+
+    <input
+        type="text"
+        name="subject"
+        placeholder="Subject"
+        required>
+
+    <textarea
+        name="message"
+        rows="6"
+        placeholder="Write your message..."
+        required></textarea>
+
+    <button
+        type="submit"
+        class="btn primary">
+
+        Send Message
+
+    </button>
+
+</form>
+<div id="success-message">
+
+    ✅ Message Sent Successfully!
+
+</div>
+
+        </div>
+
+    </div>
+
 </section>
 
-<!-- ================= PROJECTS ================= -->
-<section id="projects">
-  <h2>Projects</h2>
+<!--================ FOOTER =================-->
 
-  <h3>AI-Powered Fraud Investigation System (ML + GenAI)</h3>
-  <p>
-    <strong>Role:</strong> Project Developer<br>
-    <strong>Technologies:</strong>  Python, Scikit-learn, Isolation Forest, SHAP, GenAI (LLMs), OpenRouter API, Streamlit, Pandas, NumPy
-  </p>
+<footer>
 
-  <ul>
-    <li>
-    Designed and built an <b>AI-powered fraud investigation system</b> to analyze financial transactions in <b>near 
-    real time</b> machine learning and GenAI.
-    </li>
-    <li>
-    Implemented <b>Isolation Forest–based anomaly detection</b> to identify suspicious transaction patterns and 
-    generate <b>fraud risk scores</b>.
-    </li>
-    <li>
-    <b>Integrated Explainable AI (SHAP)</b> to interpret model predictions and surface key risk drivers, supporting 
-    <b>regulatory and audit transparency</b>.
-    </li>
-    <li>
-    Developed a <b>Gen AI reasoning layer</b> using <b>OpenRouter (OpenAI-compatible API)</b> to produce <b>human
-    readable fraud</b> explanations and investigator-ready analytical reports. Built an <b>interactive Streamlit</b> prototype to simulate real-world fraud analysis workflows for investigators 
-    and analysts.
-    </li>
-    <li>
-    Applied <b>secure API key management</b> using environment variables and .env files following production best 
-    practices. Architected the system with <b>clear separation of concerns</b> across ML, XAI, LLM, and UI layers to enable 
-    scalability and future API deployment.
-    </li>
-  </ul>
-  <h3>BHOT WATCH: IOT BASED WEARABLE HEALTH MONITORING SYSTEM </h3>
-  <p>
-    <strong>Role:</strong> Team Member<br>
-    <strong>Technologies:</strong> IoT (Internet of Things),Sensors – BP sensor, Microcontroller (Arduino), Wireless Communication (Wi-Fi & Bluetooth), Embedded Programming (C), Cloud Interface.
-  </p>
-<ul>
-    <li>BHOT WATCH is an IoT-based wearable health monitoring system designed to track vital signs in real time.</li>
-    <li>It continuously monitors blood pressure, heart rate, oxygen saturation, and body temperature. The system sends alerts when abnormal health conditions are detected to ensure timely action.</li>  
-    <li>It also supports real-time location tracking, making it useful for personal and remote health monitoring.</li>  
+    <h2>Naveen Babu Bellagubbala</h2>
 
-</ul>
+    <p>
 
-  <h3>Community Survey Project – Digital Awareness Program</h3>
-<p>
-  <strong>Duration:</strong> 3 Months (Jul 2024 – Sep 2024)<br>
-  <strong>Role:</strong> Team Member – Survey & Data Collection
-</p>
+        Generative AI Engineer | Python Developer |
+        FastAPI | LangChain | AI Agents
 
-<ul>
-  <li>
-    Conducted a structured community survey to assess digital literacy and awareness of online
-    government services among local residents.
-  </li>
-  <li>
-    Collected, analyzed, and documented survey data to identify key challenges related to digital access,
-    online service usage, and technology adoption.
-  </li>
-  <li>
-    Interacted with diverse groups including elderly and non-technical users, improving communication,
-    problem-solving, and data-gathering skills.
-  </li>
-  <li>
-    Contributed to preparing reports and presenting survey findings, focusing on practical solutions
-    and measurable outcomes.
-  </li>
-</ul>
+    </p>
 
-</section>
+    <div class="footer-social">
 
-<!-- ================= INTERNSHIPS ================= -->
-<section id="internships">
-  <h2>Internships</h2>
-  <ul>
+        <a href="https://github.com/naveenbabubellagubbala">
 
-    <li>
-      <strong>Embedded Systems Intern</strong> – BIST Technologies Pvt. Ltd.<br>
-      <em>Oct 2024 – Apr 2025</em>
-      <ul>
-        <li>Worked with microcontrollers, sensors, and embedded system fundamentals.</li>
-        <li>Developed and tested embedded programs using C and Python.</li>
-        <li>Assisted in debugging hardware–software integration issues.</li>
-      </ul>
-    </li>
+            <i class="fab fa-github"></i>
 
-    <li>
-      <strong>Machine Learning Intern</strong> – BIST Technologies Pvt. Ltd.<br>
-      <em>May 2024 – Jul 2024</em>
-      <ul>
-        <li>Worked on data preprocessing, feature selection, and model training.</li>
-        <li>Assisted in building ML models to analyze data patterns.</li>
-        <li>Gained exposure to Python-based ML workflows.</li>
-      </ul>
-    </li>
+        </a>
 
-    <li>
-      <strong>Signals & Telecommunications Intern</strong> – South Central Railway, Vijayawada<br>
-      <em>May 2023 – Jul 2023</em>
-      <ul>
-        <li>Learned signal processing concepts used in railway communication systems.</li>
-        <li>Assisted in testing and analyzing communication signals.</li>
-        <li>Observed large-scale infrastructure troubleshooting processes.</li>
-      </ul>
-    </li>
+        <a href="https://linkedin.com/in/naveenbabubellagubbala">
 
-  </ul>
-</section>
+            <i class="fab fa-linkedin"></i>
 
-<!-- ================= CERTIFICATIONS ================= -->
-<section id="certifications">
-  <h2>Certifications</h2>
-  <ul>
-    <li>
-      <strong>Python (Basic) Certification</strong> – HackerRank (Jul 2024)<br>
-      Skills: Python Programming, Control Structures, Functions, Data Types<br>
-      <a href="./python_basic certificate.pdf" target="_blank">
-        View Certificate
-      </a>
-    </li>
+        </a>
 
-    <li>
-      <strong>NPTEL – Introduction to Internet of Things</strong> – IIT Kharagpur (Jul–Oct 2024)<br>
-      12-week Online Certification | Score: 55%<br>
-      <a href="./nptel_certificate.pdf" target="_blank">
-        View Certificate
-      </a>
-    </li>
+        <a href="mailto:naveenbabubellagubbala@gmail.com">
 
-  </ul>
-</section>
+            <i class="fa-solid fa-envelope"></i>
+
+        </a>
+
+    </div>
+
+    <p class="copyright">
+
+        © 2026 Naveen Babu Bellagubbala.
+        All Rights Reserved.
+
+    </p>
+
+</footer>
+
+<!-- Back To Top -->
+
+<button id="topBtn">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
 
 
-<!-- ================= CONTACT ================= -->
-<section id="contact">
-  <h2>Contact</h2>
-  <p>
-    Email: <a href="mailto:naveenbabubellagubbala@gmail.com">naveenbabubellagubbala.com</a><br>
-    Phone: +91 6303001651<br>
-    LinkedIn: <a href="https://www.linkedin.com/in/naveenbabubellagubbala" target="_blank">linkedin.com/in/naveenbabubellagubbala</a><br>
-    GitHub: <a href="https://github.com/naveenbabubellagubbala" target="_blank">github.com/naveenbabubellagubbala</a>
-  </p>
-</section>
 
-<!-- ================= ATS KEYWORDS (HIDDEN) ================= -->
-<section style="display:none;">
-Software Developer, Entry Level Software Engineer, Python Developer, REST API, Git, GitHub,
-Machine Learning, CNN, RNN, Gen-AI Developer
-</section>
+    <!-- Scripts -->
 
-<!-- ================= RESUME ================= -->
-<section id="resume">
-  <h2>Resume</h2>
-  <p>
-    <a href="./naveen_babu_resume.pdf" target="_blank" class="btn">Download Resume</a>
-  </p>
-</section>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
-<!-- ================= JS ================= -->
-<script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script src="script.js"></script>
 
 </body>
+
 </html>
